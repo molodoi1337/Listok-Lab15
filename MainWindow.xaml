@@ -17,6 +17,7 @@
     <Separator/>
     <MenuItem Header="_Сохранить" Command="Save"/>
     <MenuItem Header="Сохранить _как…" Command="SaveAs" InputGestureText="Ctrl+Shift+S"/>
+    <MenuItem Header="Экспорт текста в HTML (Pro)…" Click="ExportHtml"/>
     <Separator/><MenuItem Header="_Выход" Click="Exit"/>
    </MenuItem>
    <MenuItem Header="_Правка">
@@ -27,6 +28,10 @@
     <MenuItem Header="Копировать" Command="Copy" CommandTarget="{Binding ElementName=Editor}"/>
     <MenuItem Header="Вставить" Command="Paste" CommandTarget="{Binding ElementName=Editor}"/>
     <MenuItem Header="Выделить всё" Command="SelectAll" CommandTarget="{Binding ElementName=Editor}"/>
+   </MenuItem>
+   <MenuItem x:Name="Edition" Header="Листок Free">
+    <MenuItem Header="Активировать Pro…" Click="Activate"/>
+    <MenuItem x:Name="ResetItem" Header="Удалить локальную лицензию" Click="ResetLicense"/>
    </MenuItem>
   </Menu>
   <ToolBarTray DockPanel.Dock="Top" IsLocked="True" Background="White">
@@ -53,3 +58,4 @@
   </Border>
  </DockPanel>
 </Window>
+

@@ -19,6 +19,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        RefreshLicense();
         SizeBox.ItemsSource = new[] { 8, 9, 10, 11, 12, 14, 16, 18, 20, 24, 28, 32, 36, 48, 72 };
         ready = true;
         Reset(new FlowDocument(), null);
@@ -154,3 +155,4 @@ public partial class MainWindow : Window
     private void OnClosing(object? sender, CancelEventArgs e) => e.Cancel = !MayDiscard();
     private void Exit(object sender, RoutedEventArgs e) => Close();
 }
+

@@ -5,4 +5,9 @@
     <UseWPF>true</UseWPF>
     <Nullable>enable</Nullable>
   </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Server/**/*.cs"/>
+    <PackageReference Include="System.Management" Version="9.0.4"/>
+  </ItemGroup>
 </Project>
+

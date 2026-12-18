@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="Listok.csproj" />
+  <Project Path="Server/Server.csproj" />
 </Solution>
+
